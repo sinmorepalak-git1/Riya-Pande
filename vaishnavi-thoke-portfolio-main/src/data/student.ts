@@ -182,100 +182,93 @@ export interface StudentProfile {
 }
 
 export const student: StudentProfile = {
-  fullName: "Pallavi Jaiswal",
-  displayName: "Pallavi Jaiswal",
-  brandName: "Pallavi",
-  initials: "PJ",
-  email: "jaiswalpallavi338@gmail.com",
-  phone: "+91 7054048404",
-  whatsappNumber: "917054048404",
-  college: "G.H. Raisoni University, Amravati",
+  fullName: "Riya Pande",
+  displayName: "Riya Pande",
+  brandName: "Riya",
+  initials: "RP",
+  email: "riyapande007@gmail.com",
+  phone: "+91 9021404203",
+  whatsappNumber: "919021404203",
+  college: "DBATU",
   collegeShort: "",
-  degree: "Bachelor of Technology",
-  degreeShort: "B.Tech",
-  branch: "",
-  academicYear: "Fourth Year",
-  division: "B",
-  educationWatermark: "04",
+  degree: "",
+  degreeShort: "",
+  branch: "IT",
+  academicYear: "1st Year",
+  division: "C",
+  educationWatermark: "01",
 
-  // Replace these placeholder URLs with the student's actual social profile URLs.
-  socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "Linkedin" },
-    { label: "Instagram", href: "https://www.instagram.com/", icon: "Instagram" },
-  ],
+  // Add social profile URLs here if available.
+  socials: [],
 
   hero: {
     eyebrow: "Welcome to my portfolio",
     greeting: "Hi, I'm",
-    nameFirst: "Pallavi",
-    nameHighlight: "Jaiswal",
+    nameFirst: "Riya",
+    nameHighlight: "Pande",
     roles: [
-      "Digital Marketing Enthusiast",
-      "Content Creator",
-      "Social Media Enthusiast",
-      "Creative Professional",
+      "Artificial Intelligence Enthusiast",
+      "1st Year IT-C Student",
+      "DBATU Student",
     ],
     description:
-      "I'm Pallavi Jaiswal, a fourth-year B.Tech student at G.H. Raisoni University, Amravati. I'm passionate about digital marketing and social media content creation. I enjoy exploring creative ideas, developing marketing skills, and creating engaging digital experiences.",
-    primaryCtaLabel: "Explore My Skills",
+      "I'm Riya Pande, a 1st Year IT-C student at DBATU. My primary interest is Artificial Intelligence, and I am focused on learning and growing in this field alongside my studies.",
+    primaryCtaLabel: "Explore My Interest",
     secondaryCtaLabel: "Let's Connect",
-    codeTag: "< creating />",
-    chipLabel: "B.TECH STUDENT",
+    codeTag: "< ai />",
+    chipLabel: "1ST YEAR · IT-C",
     topCard: {
-      title: "Creative mindset",
-      subtitle: "Exploring digital trends daily",
-      icon: "Sparkles",
+      title: "Primary Interest",
+      subtitle: "Artificial Intelligence",
+      icon: "Brain",
     },
     bottomCard: {
-      title: "Focused on",
-      subtitle: "Marketing · Content Creation",
-      icon: "Compass",
+      title: "Academic Details",
+      subtitle: "1st Year · IT-C · DBATU",
+      icon: "GraduationCap",
     },
+    metaText: "1st Year · IT-C · DBATU",
   },
 
   about: {
     eyebrow: "A little about me",
-    headingLine1: "Creativity Meets",
-    headingHighlight: "Digital Innovation",
+    headingLine1: "Exploring",
+    headingHighlight: "Artificial Intelligence",
     description:
-      "I'm currently pursuing my fourth year of B.Tech at G.H. Raisoni University, Amravati. I have a strong interest in digital marketing and social media content creation. I enjoy exploring digital trends, developing creative strategies, and continuously learning new skills.",
+      "I'm Riya Pande, currently in my 1st Year in Branch/Division IT-C at DBATU. My primary interest is Artificial Intelligence.",
     educationKicker: "Where I am now",
-    focusKicker: "What drives me",
-    focusTitle: "Digital Marketing & Content",
-    focusMain: "Creative Professional",
+    focusKicker: "Primary interest",
+    focusTitle: "Artificial Intelligence",
+    focusMain: "Artificial Intelligence",
     focusCopy:
-      "Exploring digital trends, creative strategies, and engaging social media content creation.",
-    quote: "Great digital experiences begin with curiosity, creativity, and clear storytelling.",
+      "Artificial Intelligence is my primary area of interest alongside my 1st Year IT-C studies at DBATU.",
+    quote: "Curiosity in Artificial Intelligence, grounded in steady academic learning.",
   },
 
   skillsSection: {
     eyebrow: "What I focus on",
-    headingStart: "Skills &",
-    headingHighlight: "Interests.",
+    headingStart: "Interest &",
+    headingHighlight: "Focus.",
     description:
-      "Areas I actively explore across digital marketing and social media content creation.",
-    footnote: "Core areas of interest and learning — continuously growing with practice.",
+      "Highlighting my primary interest in Artificial Intelligence and my current academic profile at DBATU.",
+    footnote: "Artificial Intelligence is my primary area of interest.",
   },
 
   skills: [
     {
-      title: "Digital Marketing",
+      title: "Primary Interest",
       accent: "violet",
-      icon: "Megaphone",
-      items: [
-        { label: "Digital Marketing", icon: "TrendingUp" },
-        { label: "Social Media Marketing", icon: "Share2" },
-        { label: "Digital Promotion", icon: "Sparkles" },
-      ],
+      icon: "Brain",
+      items: [{ label: "Artificial Intelligence", icon: "Brain" }],
     },
     {
-      title: "Content Creation",
+      title: "Academic Profile",
       accent: "cyan",
-      icon: "Video",
+      icon: "GraduationCap",
       items: [
-        { label: "Social Media Content Creation", icon: "Share2" },
-        { label: "Creative Content Ideas", icon: "Lightbulb" },
-        { label: "Digital Storytelling", icon: "PenLine" },
+        { label: "DBATU", icon: "Building2" },
+        { label: "1st Year", icon: "Calendar" },
+        { label: "IT-C", icon: "Layers" },
       ],
     },
   ],
@@ -303,40 +296,25 @@ export const student: StudentProfile = {
     eyebrow: "Continuous learning",
     headingStart: "My Learning",
     headingHighlight: "Journey.",
-    description:
-      "Focused launchpad programs supporting my growth in digital marketing and content creation.",
-    footnote:
-      "Each program reflects a learning path I am exploring to strengthen my creative and marketing foundation.",
+    description: "Learning programs supporting my academic growth.",
+    footnote: "",
   },
-  launchpads: [
-    {
-      title: "Digital Marketing Launchpad",
-      category: "Marketing",
-      icon: "Megaphone",
-      accent: "violet",
-    },
-    {
-      title: "Content Creation Launchpad",
-      category: "Media",
-      icon: "Video",
-      accent: "cyan",
-    },
-  ],
+  launchpads: [],
 
   educationSection: {
     eyebrow: "The foundation",
-    headingStart: "Growing with",
-    headingHighlight: "every semester.",
+    headingStart: "1st Year at",
+    headingHighlight: "DBATU.",
     description:
-      "Bachelor of Technology (B.Tech) at G.H. Raisoni University, Amravati. Fourth Year, Division B, combining academic learning with a passion for digital marketing and creative content.",
+      "1st Year student in Branch/Division IT-C at DBATU, with a primary interest in Artificial Intelligence.",
   },
 
   contactSection: {
     eyebrow: "A message starts it",
-    headingStart: "Let's Connect & Create Something",
-    headingHighlight: "Amazing.",
+    headingStart: "Let's Connect on",
+    headingHighlight: "Artificial Intelligence.",
     description:
-      "Have an idea, a collaboration in mind, or want to talk about digital marketing and content creation? I'd love to hear from you.",
+      "Have a question or want to connect about Artificial Intelligence? Reach out via email, phone, or WhatsApp.",
     emailButtonLabel: "Email Me",
     whatsappButtonLabel: "WhatsApp",
     formStep: "01 / SAY HELLO",
@@ -346,21 +324,21 @@ export const student: StudentProfile = {
   },
 
   closing: {
-    highlight: "Creativity.",
-    rest: "Strategy. Growth.",
+    highlight: "AI.",
+    rest: "Curiosity. Learning.",
   },
 
   footer: {
-    tagline: "Crafted with creativity and continuous learning.",
+    tagline: "1st Year IT-C · DBATU · Artificial Intelligence.",
   },
 
   seo: {
-    title: "Pallavi Jaiswal | Portfolio",
+    title: "Riya Pande | Portfolio",
     description:
-      "Meet Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati passionate about digital marketing and social media content creation.",
-    ogTitle: "Pallavi Jaiswal | Portfolio",
+      "Meet Riya Pande, a 1st Year IT-C student at DBATU with a primary interest in Artificial Intelligence.",
+    ogTitle: "Riya Pande | Portfolio",
     ogDescription:
-      "Fourth Year B.Tech student at G.H. Raisoni University, Amravati exploring digital marketing and social media content creation.",
+      "1st Year IT-C student at DBATU with a primary interest in Artificial Intelligence.",
   },
 };
 

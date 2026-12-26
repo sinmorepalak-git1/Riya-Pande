@@ -1,6 +1,6 @@
-# Pallavi Jaiswal Portfolio
+# Riya Pande Portfolio
 
-Personal portfolio website for Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati.
+Personal portfolio website for Riya Pande, a 1st Year IT-C student at DBATU.
 
 This project was built with [Lovable](https://lovable.dev).
 

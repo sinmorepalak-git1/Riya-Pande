@@ -286,10 +286,15 @@ function Index() {
 
   const educationSummaryParts = [
     student.degreeShort + (student.branch ? ` — ${student.branch}` : ""),
-  ];
+  ].filter(Boolean);
+  const educationCardMain = student.degree
+    ? `${student.degree} (${educationSummaryParts.join("")})`
+    : student.branch && student.division
+      ? `${student.branch}-${student.division}`
+      : student.branch || student.college;
   const educationSubline = [
     student.academicYear,
-    student.division ? `Division ${student.division}` : "",
+    student.degree && student.division ? `Division ${student.division}` : "",
     student.college + (student.collegeShort ? ` (${student.collegeShort})` : ""),
   ]
     .filter(Boolean)
@@ -453,9 +458,7 @@ function Index() {
               </div>
               <p className="card-kicker">{student.about.educationKicker}</p>
               <h3>Education</h3>
-              <p className="card-main">
-                {student.degree} ({educationSummaryParts.join("")})
-              </p>
+              <p className="card-main">{educationCardMain}</p>
               <p className="card-copy">{educationSubline}.</p>
               <span className="card-index">01</span>
             </article>
@@ -688,10 +691,12 @@ function Index() {
               </h2>
               <p className="section-intro">{student.educationSection.description}</p>
               <div className="education-details">
-                <div>
-                  <span>Degree</span>
-                  <strong>{student.degree}</strong>
-                </div>
+                {student.degree ? (
+                  <div>
+                    <span>Degree</span>
+                    <strong>{student.degree}</strong>
+                  </div>
+                ) : null}
                 {student.branch ? (
                   <div>
                     <span>Branch</span>
